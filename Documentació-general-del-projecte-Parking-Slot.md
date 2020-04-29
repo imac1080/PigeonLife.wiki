@@ -14,6 +14,10 @@
 
 - El colom no pot saltar, però sí moure en totes direccions.
 
+- Tindràs la opció de registrar-te per guardar el teu ranking.
+
+- Tindràs la opció de continuar sense registrar-te, guardant el teu ranking local.
+
 
 # Diagrama de desplegament 📉 
 
@@ -21,13 +25,20 @@
 
 
 # Especificacions no funcionals 📋 
-#### He decidit fer aquest projecte amb C# / .NET que es el llegnuatge que utlitza Unity, Mongo Atlas DB i Google Play Store. Ho he decidit per varies raons:
+#### He decidit fer aquest projecte amb C# / .NET que es el llenguatge que utilitza Unity, Mongo Atlas DB i Google Play Store. Ho he decidit per varies raons:
 
 - Per una banda, amplio el coneixement del llenguatge de Unity C# / .NET.
 
-- Per altra banda utilizo la pontència de la base de dades Mongo Altas, considerant la seva fluidesa de desplegament.
+- Per altra banda utilitzo la ponència de la base de dades Mongo Altas, considerant la seva fluïdesa de desplegament.
 
+- La aplicació es desenvoluparà en 64 bit i 32 bit. Obligatori per la seva pujada a Google Play.
+
+- La aplicació es publicarà a la tenda de descàrregues Google Play, descàrrega i actualitzacions gratuïtes.
 
 # Wireframes 📱 
+
+![](https://i.imgur.com/JjV90YX.jpg)
+![](https://i.imgur.com/zetDsx3.jpg)
+![](https://i.imgur.com/sPlOU99.jpg)
 
 
