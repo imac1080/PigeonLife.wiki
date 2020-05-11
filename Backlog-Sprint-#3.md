@@ -7,5 +7,5 @@
 - Proves de conexió amb multiples dispositius (2h) ✅ 
 - Implementar nova escena per la sala de espera de tots els usuaris (2h) ✅ 
 - Sincornitzar totes variables de usuaris locals amb el creador de la sala (3h) ✅ 
-- Crear funcions de compartir la aplicació (2h) 
+- Crear funcions de compartir la aplicació (2h) ✅
 - Integrar anuncis a la aplicació per fer projecte sostenible (3h) 
