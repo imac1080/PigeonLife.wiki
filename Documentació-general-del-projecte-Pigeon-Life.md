@@ -20,6 +20,8 @@
 
 - Tindràs l'opció de jugar multijugador, requerirà d'una connexió a internet i bona cobertura.
 
+- Contrasenyes guardades amb encriptació Hash.
+
 # Diagrama de desplegament 📉
 
 ![](https://i.imgur.com/Lfm4vf4.png)
