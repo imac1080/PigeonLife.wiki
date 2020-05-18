@@ -43,10 +43,10 @@
 ![](https://i.imgur.com/lSCjYGe.png)
 ![](https://i.imgur.com/bvlh01r.png)
 ![](https://i.imgur.com/059RpMF.png)
+![](https://i.imgur.com/OAFtSBi.png)
 ![](https://i.imgur.com/wkUnZyS.png)
 ![](https://i.imgur.com/iiZTOq0.png)
 ![](https://i.imgur.com/n41mKR3.png)
-![](https://i.imgur.com/OAFtSBi.png)
 
 # Google Play
 https://play.google.com/store/apps/details?id=com.DVR.PigeonLife
