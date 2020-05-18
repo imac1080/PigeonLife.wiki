@@ -46,6 +46,7 @@
 ![](https://i.imgur.com/k5RJ1uT.png)
 ![](https://i.imgur.com/Fcv67Qm.png)
 ![](https://i.imgur.com/1qZ67nr.png)
+![](https://i.imgur.com/OAFtSBi.png)
 ![](https://i.imgur.com/khK4X9h.png)
 
 # Google Play
