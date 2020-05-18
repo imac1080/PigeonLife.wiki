@@ -39,15 +39,14 @@
 
 # Wireframes 📱
 
-![](https://i.imgur.com/PoBVSvh.png)
-![](https://i.imgur.com/sDYb86o.png)
-![](https://i.imgur.com/MYRjtk8.png)
+![](https://i.imgur.com/SfBjUoL.png)
+![](https://i.imgur.com/lSCjYGe.png)
+![](https://i.imgur.com/bvlh01r.png)
 ![](https://i.imgur.com/059RpMF.png)
-![](https://i.imgur.com/k5RJ1uT.png)
-![](https://i.imgur.com/Fcv67Qm.png)
-![](https://i.imgur.com/1qZ67nr.png)
+![](https://i.imgur.com/wkUnZyS.png)
+![](https://i.imgur.com/iiZTOq0.png)
+![](https://i.imgur.com/n41mKR3.png)
 ![](https://i.imgur.com/OAFtSBi.png)
-![](https://i.imgur.com/khK4X9h.png)
 
 # Google Play
 https://play.google.com/store/apps/details?id=com.DVR.PigeonLife
