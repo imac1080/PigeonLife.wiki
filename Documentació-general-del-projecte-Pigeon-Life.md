@@ -52,8 +52,8 @@
 https://play.google.com/store/apps/details?id=com.DVR.PigeonLife
 
 # Videos
-- [VIDEO presentacion pigeon life 0.6](https://youtu.be/TGdsFRs6gWs)
 - [VIDEO presentacion pigeon life 0.1](https://www.youtube.com/watch?v=ZkA_X-3GGZA)
+- [VIDEO presentacion pigeon life 0.6](https://youtu.be/TGdsFRs6gWs)
 
 # Codi
 ![](https://i.imgur.com/p9Sw9jV.png)
