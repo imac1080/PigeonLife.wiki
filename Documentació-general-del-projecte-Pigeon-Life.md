@@ -59,7 +59,7 @@ https://play.google.com/store/apps/details?id=com.DVR.PigeonLife
 ![](https://i.imgur.com/p9Sw9jV.png)
 
 - Enllaç alternatiu a drive (Versions actualitzades)
-- https://drive.google.com/file/d/1wOt2bmIMufxuNJIQDp43Ac9HxCWcL87R/view?usp=sharing
+- 0.3 - https://drive.google.com/file/d/1wOt2bmIMufxuNJIQDp43Ac9HxCWcL87R/view?usp=sharing
 - 0.6 - https://drive.google.com/file/d/1jRNhuGIx0v5cmXHaf09-Pv3oCbv9IKJW/view?usp=sharing
 
 
