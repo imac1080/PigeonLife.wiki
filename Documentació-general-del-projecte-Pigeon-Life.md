@@ -51,8 +51,12 @@
 # Google Play
 https://play.google.com/store/apps/details?id=com.DVR.PigeonLife
 
+# Videos
+[VIDEO presentacion pigeon life 0.6](https://youtu.be/TGdsFRs6gWs)
+
 # Codi
 ![](https://i.imgur.com/p9Sw9jV.png)
 
 - Enllaç alternatiu a drive (Versions actualitzades)
 - https://drive.google.com/file/d/1wOt2bmIMufxuNJIQDp43Ac9HxCWcL87R/view?usp=sharing
+
