@@ -24,7 +24,7 @@
 
 # Diagrama de desplegament 📉
 
-![](https://i.imgur.com/LBabtnt.png)
+![](https://i.imgur.com/Y8MCJ9L.png)
 
 # Especificacions no funcionals 📋
 #### He decidit fer aquest projecte amb C# / .NET que es el llenguatge que utilitza Unity, Mongo Atlas DB i Google Play Store. Ho he decidit per varies raons:
